@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 8px;
+}
+
+.nav {
+    background-color: pink;
+    border-radius: 12px;
+    height: 800px;
+}
+
+a {
+    display: block-inline;
+    font-family: inter;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 2px;
+    text-decoration: none;
+    color: #950E42;
+}
+
+.home {
+   width: 100px;
+  padding: 32px 20px;
+  background: white;
+  clip-path: path(" M40 0 
+                    H360 
+                    Q400 0 400 40 
+                    V160 
+                    Q400 200 360 200
+                    H40 
+                    Q0 200 0 160 
+                    V40 
+                    Q0 0 40 0 Z"
+                );
+}
