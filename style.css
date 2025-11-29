@@ -3,15 +3,24 @@
     padding: 8px;
 }
 
-.nav {
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
     background-color: pink;
     border-radius: 12px;
-    height: 800px;
+    height: 100vh;
+}
+
+.nav {    
+    align-self: flex start;
 }
 
 a {
     display: block-inline;
-    font-family: inter;
     font-size: 16px;
     font-weight: 600;
     margin: 2px;
@@ -19,18 +28,12 @@ a {
     color: #950E42;
 }
 
-.home {
-   width: 100px;
-  padding: 32px 20px;
-  background: white;
-  clip-path: path(" M40 0 
-                    H360 
-                    Q400 0 400 40 
-                    V160 
-                    Q400 200 360 200
-                    H40 
-                    Q0 200 0 160 
-                    V40 
-                    Q0 0 40 0 Z"
-                );
+.portfolio-wrap
+{
+    align-self: center;
+    background-color: #F5F5F5;
+    border-radius: 12px;
+    height: 640px;
+    width: 480px;
+    margin-top: 120px;
 }
