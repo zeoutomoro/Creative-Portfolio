@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: pink;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 95vh;
+  flex-direction: column;
+  perspective: 1000px;
+}
+
+.cover-page {
+  position: absolute;
+  width: 420px;
+  height: 580px;
+  background-color: green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 500ms ease-in-out;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  transform-origin: left center;
+}
+.cover-page_back {
+  z-index: -1;
+  position: absolute;
+  width: 420px;
+  height: 580px;
+  background-color: green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 500ms ease-in-out;
+  transform-style: preserve-3d;
+  transform-origin: left center;
+}
+
+.move {
+  transform: translateX(210px);
+}
+
+.flipped {
+  transform: rotateY(-180deg) translateX(-210px) translateZ(-20px);
+  transform-origin: left center;
+}
+
+.unflipped {
+  transform: rotateY(0deg) translate(210px);
+  transform-origin: left center;
+}
+
+.front-page {
+  z-index: -2;
+  position: absolute;
+  width: 420px;
+  height: 580px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  transition: transform 500ms ease-in-out;
+  transform-style: preserve-3d;
+}

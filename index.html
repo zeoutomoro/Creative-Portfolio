@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Creative Portfolio</title>
+  </head>
+  <body>
+    <div class="body">
+      <div class="cover-page">
+        <h1 class="coverTitle">Title Page</h1>
+      </div>
+      <div class="front-page">
+        <h2>Front Page</h2>
+      </div>
+    </div>
+
+    <script>
+      const coverPage = document.querySelector(".cover-page");
+      const frontPage = document.querySelector(".front-page");
+      const coverTitle = document.querySelector(".coverTitle");
+      let isFlipped = false;
+
+      coverPage.addEventListener("click", function () {
+        if (isFlipped) {
+          coverPage.classList.remove("flipped");
+          setTimeout(() => {
+            coverTitle.style.opacity = 1;
+          }, 250);
+          setTimeout(() => {
+            coverPage.classList.remove("move");
+            frontPage.classList.remove("move");
+          }, 500);
+        } else {
+          coverPage.classList.add("move");
+          frontPage.classList.add("move");
+          setTimeout(() => {
+            coverPage.classList.add("flipped");
+            setTimeout(() => {
+              coverTitle.style.opacity = 0;
+            }, 250);
+          }, 500);
+        }
+        isFlipped = !isFlipped;
+      });
+    </script>
+  </body>
+</html>
